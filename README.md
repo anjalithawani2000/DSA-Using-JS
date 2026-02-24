@@ -12,8 +12,6 @@ I am solving problems regularly to strengthen my **problem-solving skills**, imp
 
 ---
 
----
-
 ## 🧠 What I’m Practicing
 - Time & Space Complexity optimization
 - Brute Force → Optimized approach
